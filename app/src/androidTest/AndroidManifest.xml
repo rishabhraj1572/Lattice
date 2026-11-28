@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <application>
+        <!-- Test APK only. Exposes two fixed synthetic payloads, never arbitrary files. -->
+        <provider
+            android:name="app.lattice.Phase3AttachmentProvider"
+            android:authorities="app.lattice.test.phase3files"
+            android:exported="true" />
+        <!-- The real system picker can browse only these two fixed, read-only synthetic documents. -->
+        <provider android:name="app.lattice.Phase3DocumentsProvider"
+            android:authorities="app.lattice.test.phase3documents" android:exported="true"
+            android:grantUriPermissions="true" android:permission="android.permission.MANAGE_DOCUMENTS">
+            <intent-filter><action android:name="android.content.action.DOCUMENTS_PROVIDER" /></intent-filter>
+        </provider>
+        <!-- Test-only synthetic callbacks. Never opens a microphone or changes the system default. -->
+        <activity android:name="app.lattice.Phase3SpeechHostActivity" android:exported="true" />
+        <service android:name="app.lattice.Phase3SpeechHostActivity$MicrophoneCapabilityService"
+            android:foregroundServiceType="microphone" android:exported="false" />
+        <service android:name="app.lattice.Phase3SpeechService"
+            android:permission="android.permission.BIND_SPEECH_RECOGNITION_SERVICE" android:exported="true">
+            <intent-filter><action android:name="android.speech.RecognitionService" /></intent-filter>
+        </service>
+        <provider android:name="app.lattice.Phase3SpeechControl"
+            android:authorities="app.lattice.test.phase3speech" android:exported="true" />
+    </application>
+</manifest>
