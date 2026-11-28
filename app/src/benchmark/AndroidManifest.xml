@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Test-only provisioning, excluded from debug and release APKs. -->
+        <activity android:name=".BenchmarkSetupActivity" android:exported="true" />
+    </application>
+</manifest>
