@@ -1,0 +1,96 @@
+{
+  "version": "1.1",
+  "transformation": "Proportional Lanczos resize to 600 px width; PNG optimization; no crop, overlays, content edits, or retouching.",
+  "captures": [
+    {
+      "file": "new-chat.png",
+      "source": "docs/verification/release-1.1/installation/release-launch-settled.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "88083381f49a18daab82d1152c77323508ffa4a62ca4f2e8bb9970615b89c0ab",
+      "sha256": "d6fd0cea99be307ea5f6b7960a03f345fdd808f8e7612f53ec472c2c31c3f152",
+      "bytes": 50381
+    },
+    {
+      "file": "chat-light.png",
+      "source": "docs/verification/release-1.1/tests/shell-attempt-10/screenshots/release-1.1-shell/shell-light-short.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "a66f4d87e4c835c54096b8a54fd1c7dcc073ad0e208656374bf83ef5f301f34a",
+      "sha256": "837695c67a2ed69f6fb64c17b50d3f8452bf6bb47113d9539e15038d7ff9c0df",
+      "bytes": 146003
+    },
+    {
+      "file": "chat-dark.png",
+      "source": "docs/verification/release-1.1/tests/shell-attempt-10/screenshots/release-1.1-shell/shell-dark-short.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "d052fefacc89cabd393e36a8a16ba85073c8df454c01a4d8e59b331be36a928d",
+      "sha256": "f9084c8fcbaec0db5b47cc6109fe0b08ae72c8304f933839f2ad0ecdf3db2ca2",
+      "bytes": 148941
+    },
+    {
+      "file": "activity-detail.png",
+      "source": "docs/verification/release-1.1/tests/features-attempt-4/screenshots/chat-thinking/chat-expanded-six-tools.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "11d1feb5a02e9f1195ceb0cc76aad88383833ebbcac1b5f142205339e0584437",
+      "sha256": "1f9f8a22f75ce25bc53213354a1bc356e4234e5e991b103b1d761de28668f402",
+      "bytes": 188667
+    },
+    {
+      "file": "keyboard.png",
+      "source": "docs/verification/release-1.1/tests/shell-attempt-10/screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "96f010c6b090cca74af8df39e4247bdf8b44a138f78d9263d829610913f39783",
+      "sha256": "bd295188ee2b40e7c9cc97a3f6ea87bf6318dfc1a3a49d02fd49eb41c6a0ec7b",
+      "bytes": 146498
+    },
+    {
+      "file": "camera-attachments.png",
+      "source": "docs/verification/release-1.1/tests/camera-attempt-4/screenshots/phase4-camera/two-immediate-attachments.png",
+      "sourceDimensions": [
+        1280,
+        2856
+      ],
+      "dimensions": [
+        600,
+        1339
+      ],
+      "sourceSha256": "26bf41c511efe1955e85e566d87a1b4d61b6ba49170e6729a76fd5c8b228ac94",
+      "sha256": "0cab87e12bebcbeaefd6d1d86ccd19bae5657cdb9c2bdef2cd3da9787c567d7f",
+      "bytes": 96129
+    }
+  ]
+}

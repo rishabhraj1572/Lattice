@@ -1,0 +1,36 @@
+# Security and privacy boundaries
+
+## Implemented controls
+
+- Standard platform TLS/certificate verification; no trust-all manager, insecure hostname verifier, or certificate bypass.
+- HTTPS required by app policy except an explicit opt-in for literal localhost/loopback/private IPv4 addresses. URLs containing userinfo, query strings, or fragments are rejected. A selected server directory must be absolute.
+- Redirects disabled for ordinary requests and SSE, avoiding accidental credential forwarding to a redirected host.
+- None, Basic, or Bearer auth configured per profile. Credentials are placed in request headers, not URL query parameters.
+- Profile DataStore payload encrypted with Android Keystore AES-GCM using a fresh IV on encryption.
+- Supported single-use pairing requests JSON without redirects/retries and saves the redeemed credential encrypted before discovery. Link/QR alternatives are not retried after a potentially consumed dispatch. Populated connection and scanner surfaces are screenshot-protected; raw entry payloads are not retained in saved-instance state, and consumed deep-link/notification data is cleared into a neutral launcher intent.
+- No analytics SDK, crash-upload service, advertising ID dependency, or middleware service. Production fixture provisioning is absent from the delivered APKs.
+- HTTP errors are mapped to bounded user messages instead of showing raw server response bodies. No HTTP body/header logging interceptor is installed.
+- Destructive conversation deletion and local-cache clearing require confirmation. Server-sensitive tools use explicit server permission decisions; Lattice does not silently approve them.
+- V2 Chat denies every tool action/resource and Work asks through session-scoped backend rules, verified before send. V1 sending is blocked because equivalent enforcement was not established. Mode/model/effort changes are blocked during active execution; no system prompt is treated as a security policy.
+- Task notifications are opt-in, generic and private, with no conversation title, prompt, host or tool payload. Visible local monitoring is bounded to one hour; stop/timeout affects monitoring, not remote execution.
+- Attachment admission limits: 100 files, 20 MiB prepared/file, 128 MiB prepared aggregate. Sequential private-file preparation and exact-length streaming base64 avoid one giant heap payload. Images resize to ≤2560 px using JPEG 92 or alpha PNG; backend/model limits can be lower. No silent splitting/discard. Private capture files are owner-scoped, deleted after successful preparation and pruned after 24 h if abandoned; failure/cancellation retains retry input.
+- Document downloads/previews have no byte cap and stream to private disk; image decoding remains bounded. Disk/provider/server limits still apply. A complete source is staged before opening a save destination, but final provider writes are not atomic. Cancellation joins the network writer before deleting its staging copy. Credentials attach only to the configured exact origin and redirects are refused. Server paths remain workspace-confined except explicit `/tmp/opencode/uploads/<UUID>/<filename>` references selecting that one upload directory through the advertised read endpoint; real-backend support for that mapping remains unverified. Server-side symlink confinement is the server's responsibility.
+- Cloud backup disabled; cloud-backup/device-transfer extraction rules exclude app data.
+- Native Android recognition uses disclosed microphone permission, waveform, Cancel/Complete and editable text. Response read-aloud controls are removed; genuine spoken-audio transcription remains unverified.
+- Temporary chat excludes content from normal local cache/history/search and persistent draft/delivery payloads. Only owned server IDs survive for best-effort idle/reconnection cleanup. The server/provider receives content; deletion is not guaranteed remote erasure or server ephemerality. Workspace commands are blocked there.
+- Client IDs and replacement intent are persisted before network mutation. Exact-ID reconciliation does not resend; explicit rejection and uncertain-delivery states are separate. Edit/regenerate requires destructive-tail confirmation, stages `files=false` and commits separately. Unknown mutation results are never automatically replayed.
+
+## Important boundaries
+
+1. **Cache confidentiality:** Room history and DataStore drafts are app-private plaintext. Device/file-based encryption and Android sandboxing are platform controls, not an app-provided encrypted database. A rooted/compromised device can expose content. There is no biometric lock or remote wipe.
+2. **Transport:** HTTP development opt-in is truly unencrypted. The manifest permits cleartext because profiles can explicitly choose private-IP HTTP; enforcement is in `EndpointPolicy`. Do not enable it over an untrusted LAN. Release remains shell-profileable for measurement, but not debuggable.
+3. **Server execution:** Prompts/commands can cause the connected agent to execute tools under the server's policy and credentials. “Always” permission decisions can persist at the server. This client is not a sandbox for a malicious engine. Only connect to a server you trust.
+4. **Provider data:** Real inference travels onward according to the connected server/provider configuration. Direct-to-server does not mean prompts never reach a model provider. The live inference tests used public synthetic text only.
+5. **Speech:** Android's recognition service receives audio. Offline preference is a request, not a guarantee that the installed service never uses the network; consent text explains this. Lattice does not send audio to OpenCode.
+6. **External actions:** Clicking a link, sharing a message, or copying text deliberately transfers content outside Lattice's process/sandbox. Remote images are not automatically downloaded by the current renderer.
+7. **Credential loss:** Reinstallation, transfer exclusion, or invalidated Keystore keys can require re-entering profiles. Forgotten profiles do not constitute a guaranteed forensic erase of all prior database pages or already displayed memory.
+8. **Signing:** The delivered release uses a local development key with a development fallback password. It is not a store/enterprise distribution identity. The key is ignored and excluded from source delivery. Configure your own protected production signing process before distribution.
+
+## Verification scope
+
+Automated policy tests cover endpoint admission, auth placement, redirects, pairing, wire contracts, session rules, delivery ownership and temporary exclusion. Earlier pairing/inventory evidence was read-only. Phase 4 explicitly authorizes dedicated real-session prompts/mutations using the existing My Openwork profile; credentials remain inside the installed UID/Keystore, with only redacted receipts/public schema exported. No browser cookies or private host configuration are extracted. Real-server acceptance and outstanding limits are recorded in `verification/phase4-0.5.0/`. Packaging checks signatures, release/debug flags, baseline assets and absent benchmark provisioning. Actual TLS/network failures are surfaced without bypass. This is not an independent penetration test, cryptographic audit, SBOM review or proof of absence of every sensitive-data leak.
