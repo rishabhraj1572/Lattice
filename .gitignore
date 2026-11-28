@@ -1,0 +1,24 @@
+.gradle/
+.kotlin/
+.tools/
+.research/
+**/build/
+local.properties
+signing.properties
+*.jks
+*.keystore
+.idea/
+*.iml
+captures/
+.test-runtime/
+.signing/
+.opencode/
+delivery/
+# Raw evidence remains in sealed release archives, not source history.
+docs/verification/**/*
+!docs/verification/**/
+!docs/verification/**/*.md
+!docs/verification/release-1.1/validation.json
+docs/screenshots/*.png
+__pycache__/
+.DS_Store
