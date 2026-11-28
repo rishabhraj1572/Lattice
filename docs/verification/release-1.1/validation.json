@@ -1,0 +1,1806 @@
+{
+  "atUtc": "2026-11-28T18:43:34.477487+00:00",
+  "result": "passed-with-stated-limitations",
+  "versionName": "1.1",
+  "versionCode": 11,
+  "applicationId": "app.lattice",
+  "deliveryScope": "delivery/1.1",
+  "evidenceScope": "docs/verification/release-1.1",
+  "unitTests": {
+    "debug": {
+      "suites": 37,
+      "tests": 258,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 13,
+      "passed": 245,
+      "skippedCases": [
+        "app.lattice.data.LiveAdvancedTest.v2PermissionRequestReplyAndReconciliation",
+        "app.lattice.data.LiveAdvancedTest.v2SwitchesAdvertisedModelsAndAgents",
+        "app.lattice.data.LiveContractTest.installedV1SessionLifecycle",
+        "app.lattice.data.LiveContractTest.installedV2SessionLifecycle",
+        "app.lattice.data.LiveContractTest.installedV2FormsAndCrossClientEvents",
+        "app.lattice.data.LiveInferenceTest.v1PromptAdmissionAndNonemptyFork",
+        "app.lattice.data.LiveInferenceTest.v2PromptAdmissionAndNonemptyFork",
+        "app.lattice.data.LiveInputTest.v2AttachmentAdmissionAndRealCancellation",
+        "app.lattice.data.LiveInputTest.v1AttachmentAdmissionAndRealCancellation",
+        "app.lattice.data.LiveInputTest.v2ServerAdvertisedCommandProducesRealReply",
+        "app.lattice.data.LiveModePolicyTest.v2AlwaysApprovalSurvivesRepeatedPreparationAndModeSwitches",
+        "app.lattice.data.LiveModePolicyTest.v2ChatAsksAndWorkAllowsEveryActionWithoutApprovals",
+        "app.lattice.data.LiveModePolicyTest.v1DoesNotAdvertiseUnverifiedModeEnforcement"
+      ]
+    },
+    "release": {
+      "suites": 37,
+      "tests": 258,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 13,
+      "passed": 245,
+      "skippedCases": [
+        "app.lattice.data.LiveAdvancedTest.v2PermissionRequestReplyAndReconciliation",
+        "app.lattice.data.LiveAdvancedTest.v2SwitchesAdvertisedModelsAndAgents",
+        "app.lattice.data.LiveContractTest.installedV1SessionLifecycle",
+        "app.lattice.data.LiveContractTest.installedV2SessionLifecycle",
+        "app.lattice.data.LiveContractTest.installedV2FormsAndCrossClientEvents",
+        "app.lattice.data.LiveInferenceTest.v1PromptAdmissionAndNonemptyFork",
+        "app.lattice.data.LiveInferenceTest.v2PromptAdmissionAndNonemptyFork",
+        "app.lattice.data.LiveInputTest.v2AttachmentAdmissionAndRealCancellation",
+        "app.lattice.data.LiveInputTest.v1AttachmentAdmissionAndRealCancellation",
+        "app.lattice.data.LiveInputTest.v2ServerAdvertisedCommandProducesRealReply",
+        "app.lattice.data.LiveModePolicyTest.v2AlwaysApprovalSurvivesRepeatedPreparationAndModeSwitches",
+        "app.lattice.data.LiveModePolicyTest.v2ChatAsksAndWorkAllowsEveryActionWithoutApprovals",
+        "app.lattice.data.LiveModePolicyTest.v1DoesNotAdvertiseUnverifiedModeEnforcement"
+      ]
+    }
+  },
+  "lint": {
+    "debug": {
+      "fatalOrError": 0,
+      "warnings": 38
+    },
+    "release": {
+      "fatalOrError": 0,
+      "warnings": 38
+    }
+  },
+  "deviceTests": {
+    "features": {
+      "atUtc": "2026-11-28T18:22:52.231803+00:00",
+      "classes": [
+        "ChatThinkingUiTest",
+        "MessagePolishReadTest",
+        "Release11UiTest"
+      ],
+      "passed": true,
+      "tests": 28,
+      "passedTests": 28,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ChatThinkingUiTest",
+            "MessagePolishReadTest",
+            "Release11UiTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/chat-thinking/chat-collapsed-six-tools.png",
+        "screenshots/chat-thinking/chat-completed-after-live-failure.png",
+        "screenshots/chat-thinking/chat-expanded-six-tools.png",
+        "screenshots/chat-thinking/work-inline-timeline-unchanged.png",
+        "screenshots/release-1.1/bottom-fade-dark.png",
+        "screenshots/release-1.1/bottom-fade-light.png",
+        "screenshots/release-1.1/completed-duration-unavailable.png",
+        "screenshots/release-1.1/tail-after-jump.png",
+        "screenshots/release-1.1/tail-short-composer.png",
+        "screenshots/release-1.1/tail-tall-composer.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions": {
+      "atUtc": "2026-11-28T18:25:47.327844+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": true,
+      "tests": 52,
+      "passedTests": 52,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "MessagePolishUiTest",
+            "Phase7UiTest",
+            "Phase7FilesTest",
+            "Phase7LoadingTest",
+            "Phase7WarningsTest",
+            "Phase5GalleryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell": {
+      "atUtc": "2026-11-28T18:21:57.818318+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": true,
+      "tests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Release11ShellTest",
+            "MainActivityEntryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "notifications": {
+      "atUtc": "2026-11-28T18:21:35.089708+00:00",
+      "classes": [
+        "TaskNotificationsTest"
+      ],
+      "passed": true,
+      "tests": 9,
+      "passedTests": 9,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "TaskNotificationsTest#optOutNeverStartsMonitoringForRunningTask",
+            "TaskNotificationsTest#profileSwitchStopsOldMonitorWithoutCancellingTask",
+            "TaskNotificationsTest#reconnectUsesUnknownOutcomeInsteadOfInventingSuccess",
+            "TaskNotificationsTest#stopMonitoringActionLeavesServerWorkUntouched",
+            "TaskNotificationsTest#approvalAndFailureAlertsAreGenericAndNeverApproveOrInterrupt",
+            "TaskNotificationsTest#backgroundCompletionIsGenericHistoryFreeAndOpensItsConversation",
+            "TaskNotificationsTest#recreationKeepsOptInAndSecondRunCanBeWatched"
+          ],
+          "log": "instrumentation-granted.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#permissionDenialKeepsOptInOffAndPreventsService"
+          ],
+          "log": "instrumentation-denied.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#androidTimeoutStopsOnlyTheLocalMonitor"
+          ],
+          "log": "instrumentation-timeout.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/screenshots/17-task-completion-generic.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "sync-policy": {
+      "atUtc": "2026-11-28T18:26:40.900904+00:00",
+      "classes": [
+        "Phase5SyncTest",
+        "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+        "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+        "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+        "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+      ],
+      "passed": true,
+      "tests": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5SyncTest",
+            "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+            "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+            "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+            "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "camera": {
+      "atUtc": "2026-11-28T18:40:00.224314+00:00",
+      "classes": [
+        "Phase4CameraTest"
+      ],
+      "passed": true,
+      "tests": 3,
+      "passedTests": 3,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase4CameraTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-camera/final.png",
+        "screenshots/phase4-camera/final.xml",
+        "screenshots/phase4-camera/immediately-attached-1.png",
+        "screenshots/phase4-camera/immediately-attached-1.xml",
+        "screenshots/phase4-camera/immediately-attached-2.png",
+        "screenshots/phase4-camera/immediately-attached-2.xml",
+        "screenshots/phase4-camera/in-app-camera-open.png",
+        "screenshots/phase4-camera/in-app-camera-open.xml",
+        "screenshots/phase4-camera/result.txt",
+        "screenshots/phase4-camera/two-immediate-attachments.png",
+        "screenshots/phase4-camera/two-immediate-attachments.xml"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-prepare": {
+      "atUtc": "2026-11-28T18:20:04.218168+00:00",
+      "classes": [
+        "ProcessRecoveryTest#prepareHeldTask"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#prepareHeldTask"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-verify": {
+      "atUtc": "2026-11-28T18:20:11.086120+00:00",
+      "classes": [
+        "ProcessRecoveryTest#verifyAfterForceStop"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#verifyAfterForceStop"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/cold-new-chat.json",
+        "screenshots/phase4-process-recovery/cold-new-chat.png",
+        "screenshots/phase4-process-recovery/completed.json",
+        "screenshots/phase4-process-recovery/completed.png",
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png",
+        "screenshots/phase4-process-recovery/restored-active.json",
+        "screenshots/phase4-process-recovery/restored-active.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "image-prepare": {
+      "atUtc": "2026-11-28T18:20:29.642747+00:00",
+      "classes": [
+        "Phase5ImageRecoveryTest#prepareImagesAndDraft"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5ImageRecoveryTest#prepareImagesAndDraft"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase5-image-recovery/prepared.json",
+        "screenshots/phase5-image-recovery/prepared.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "image-verify": {
+      "atUtc": "2026-11-28T18:20:33.198458+00:00",
+      "classes": [
+        "Phase5ImageRecoveryTest#verifyImagesAfterForceStop"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5ImageRecoveryTest#verifyImagesAfterForceStop"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase5-image-recovery/cold-new-chat.png",
+        "screenshots/phase5-image-recovery/prepared.json",
+        "screenshots/phase5-image-recovery/prepared.png",
+        "screenshots/phase5-image-recovery/restored.json",
+        "screenshots/phase5-image-recovery/restored.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    }
+  },
+  "deviceTestEvidence": {
+    "features": "features-attempt-4",
+    "synthetic-regressions": "synthetic-regressions-attempt-5",
+    "shell": "shell-attempt-10",
+    "notifications": "notifications-attempt-4",
+    "sync-policy": "sync-policy-attempt-2",
+    "camera": "camera-attempt-4",
+    "process-prepare": "process-prepare-attempt-2",
+    "process-verify": "process-verify-attempt-2",
+    "image-prepare": "image-prepare-attempt-1",
+    "image-verify": "image-verify-attempt-1"
+  },
+  "finalDeviceChecks": 126,
+  "retainedAttempts": {
+    "camera-attempt-1": {
+      "atUtc": "2026-11-28T18:17:43.744118+00:00",
+      "classes": [
+        "Phase4CameraTest"
+      ],
+      "passed": true,
+      "tests": 3,
+      "passedTests": 3,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase4CameraTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "camera-attempt-2": {
+      "atUtc": "2026-11-28T18:27:48.053068+00:00",
+      "classes": [
+        "Phase4CameraTest"
+      ],
+      "passed": false,
+      "tests": 3,
+      "passedTests": 2,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase4CameraTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": false
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "camera-attempt-4": {
+      "atUtc": "2026-11-28T18:40:00.224314+00:00",
+      "classes": [
+        "Phase4CameraTest"
+      ],
+      "passed": true,
+      "tests": 3,
+      "passedTests": 3,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase4CameraTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-camera/final.png",
+        "screenshots/phase4-camera/final.xml",
+        "screenshots/phase4-camera/immediately-attached-1.png",
+        "screenshots/phase4-camera/immediately-attached-1.xml",
+        "screenshots/phase4-camera/immediately-attached-2.png",
+        "screenshots/phase4-camera/immediately-attached-2.xml",
+        "screenshots/phase4-camera/in-app-camera-open.png",
+        "screenshots/phase4-camera/in-app-camera-open.xml",
+        "screenshots/phase4-camera/result.txt",
+        "screenshots/phase4-camera/two-immediate-attachments.png",
+        "screenshots/phase4-camera/two-immediate-attachments.xml"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "features-attempt-1": {
+      "atUtc": "2026-11-28T17:23:42.036397+00:00",
+      "classes": [
+        "ChatThinkingUiTest",
+        "MessagePolishReadTest",
+        "Release11UiTest"
+      ],
+      "passed": true,
+      "tests": 28,
+      "passedTests": 28,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "1051cbaebaf61f00d0de8c0b327f9d3b5ed9182a7e83d1e846a6a71330b539ad",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "1ecd0f5331b65b89ce3a7688f65856349ca07636a8e690c283b83add99b9828a"
+      },
+      "evidence": [
+        "screenshots/chat-thinking/chat-collapsed-six-tools.png",
+        "screenshots/chat-thinking/chat-completed-after-live-failure.png",
+        "screenshots/chat-thinking/chat-expanded-six-tools.png",
+        "screenshots/chat-thinking/work-inline-timeline-unchanged.png",
+        "screenshots/release-1.1/bottom-fade-dark.png",
+        "screenshots/release-1.1/bottom-fade-light.png",
+        "screenshots/release-1.1/completed-duration-unavailable.png",
+        "screenshots/release-1.1/tail-after-jump.png",
+        "screenshots/release-1.1/tail-short-composer.png",
+        "screenshots/release-1.1/tail-tall-composer.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "features-attempt-2": {
+      "atUtc": "2026-11-28T17:59:11.368868+00:00",
+      "classes": [
+        "ChatThinkingUiTest",
+        "MessagePolishReadTest",
+        "Release11UiTest"
+      ],
+      "passed": true,
+      "tests": 28,
+      "passedTests": 28,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d75f66ae56743eeb42706562f5fc2460df3081da2e3e6a09f293404202e08de"
+      },
+      "evidence": [
+        "screenshots/chat-thinking/chat-collapsed-six-tools.png",
+        "screenshots/chat-thinking/chat-completed-after-live-failure.png",
+        "screenshots/chat-thinking/chat-expanded-six-tools.png",
+        "screenshots/chat-thinking/work-inline-timeline-unchanged.png",
+        "screenshots/release-1.1/bottom-fade-dark.png",
+        "screenshots/release-1.1/bottom-fade-light.png",
+        "screenshots/release-1.1/completed-duration-unavailable.png",
+        "screenshots/release-1.1/tail-after-jump.png",
+        "screenshots/release-1.1/tail-short-composer.png",
+        "screenshots/release-1.1/tail-tall-composer.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "features-attempt-3": {
+      "atUtc": "2026-11-28T18:13:30.248699+00:00",
+      "classes": [
+        "ChatThinkingUiTest",
+        "MessagePolishReadTest",
+        "Release11UiTest"
+      ],
+      "passed": true,
+      "tests": 28,
+      "passedTests": 28,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ChatThinkingUiTest",
+            "MessagePolishReadTest",
+            "Release11UiTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/chat-thinking/chat-collapsed-six-tools.png",
+        "screenshots/chat-thinking/chat-completed-after-live-failure.png",
+        "screenshots/chat-thinking/chat-expanded-six-tools.png",
+        "screenshots/chat-thinking/work-inline-timeline-unchanged.png",
+        "screenshots/release-1.1/bottom-fade-dark.png",
+        "screenshots/release-1.1/bottom-fade-light.png",
+        "screenshots/release-1.1/completed-duration-unavailable.png",
+        "screenshots/release-1.1/tail-after-jump.png",
+        "screenshots/release-1.1/tail-short-composer.png",
+        "screenshots/release-1.1/tail-tall-composer.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "features-attempt-4": {
+      "atUtc": "2026-11-28T18:22:52.231803+00:00",
+      "classes": [
+        "ChatThinkingUiTest",
+        "MessagePolishReadTest",
+        "Release11UiTest"
+      ],
+      "passed": true,
+      "tests": 28,
+      "passedTests": 28,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ChatThinkingUiTest",
+            "MessagePolishReadTest",
+            "Release11UiTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/chat-thinking/chat-collapsed-six-tools.png",
+        "screenshots/chat-thinking/chat-completed-after-live-failure.png",
+        "screenshots/chat-thinking/chat-expanded-six-tools.png",
+        "screenshots/chat-thinking/work-inline-timeline-unchanged.png",
+        "screenshots/release-1.1/bottom-fade-dark.png",
+        "screenshots/release-1.1/bottom-fade-light.png",
+        "screenshots/release-1.1/completed-duration-unavailable.png",
+        "screenshots/release-1.1/tail-after-jump.png",
+        "screenshots/release-1.1/tail-short-composer.png",
+        "screenshots/release-1.1/tail-tall-composer.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "image-prepare-attempt-1": {
+      "atUtc": "2026-11-28T18:20:29.642747+00:00",
+      "classes": [
+        "Phase5ImageRecoveryTest#prepareImagesAndDraft"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5ImageRecoveryTest#prepareImagesAndDraft"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase5-image-recovery/prepared.json",
+        "screenshots/phase5-image-recovery/prepared.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "image-verify-attempt-1": {
+      "atUtc": "2026-11-28T18:20:33.198458+00:00",
+      "classes": [
+        "Phase5ImageRecoveryTest#verifyImagesAfterForceStop"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5ImageRecoveryTest#verifyImagesAfterForceStop"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase5-image-recovery/cold-new-chat.png",
+        "screenshots/phase5-image-recovery/prepared.json",
+        "screenshots/phase5-image-recovery/prepared.png",
+        "screenshots/phase5-image-recovery/restored.json",
+        "screenshots/phase5-image-recovery/restored.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "notifications-attempt-1": {
+      "atUtc": "2026-11-28T18:02:15.339016+00:00",
+      "classes": [
+        "TaskNotificationsTest"
+      ],
+      "passed": false,
+      "tests": 9,
+      "passedTests": 2,
+      "failedTests": 7,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d75f66ae56743eeb42706562f5fc2460df3081da2e3e6a09f293404202e08de"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "notifications-attempt-2": {
+      "atUtc": "2026-11-28T18:05:44.200548+00:00",
+      "classes": [
+        "TaskNotificationsTest"
+      ],
+      "passed": false,
+      "tests": 7,
+      "passedTests": 6,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "TaskNotificationsTest#optOutNeverStartsMonitoringForRunningTask",
+            "TaskNotificationsTest#profileSwitchStopsOldMonitorWithoutCancellingTask",
+            "TaskNotificationsTest#reconnectUsesUnknownOutcomeInsteadOfInventingSuccess",
+            "TaskNotificationsTest#stopMonitoringActionLeavesServerWorkUntouched",
+            "TaskNotificationsTest#approvalAndFailureAlertsAreGenericAndNeverApproveOrInterrupt",
+            "TaskNotificationsTest#backgroundCompletionIsGenericHistoryFreeAndOpensItsConversation",
+            "TaskNotificationsTest#recreationKeepsOptInAndSecondRunCanBeWatched"
+          ],
+          "log": "instrumentation-granted.txt",
+          "exitCode": 0,
+          "passed": false
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d75f66ae56743eeb42706562f5fc2460df3081da2e3e6a09f293404202e08de"
+      },
+      "evidence": [
+        "screenshots/screenshots/17-task-completion-generic.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "notifications-attempt-3": {
+      "atUtc": "2026-11-28T18:08:35.736541+00:00",
+      "classes": [
+        "TaskNotificationsTest"
+      ],
+      "passed": true,
+      "tests": 9,
+      "passedTests": 9,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "TaskNotificationsTest#optOutNeverStartsMonitoringForRunningTask",
+            "TaskNotificationsTest#profileSwitchStopsOldMonitorWithoutCancellingTask",
+            "TaskNotificationsTest#reconnectUsesUnknownOutcomeInsteadOfInventingSuccess",
+            "TaskNotificationsTest#stopMonitoringActionLeavesServerWorkUntouched",
+            "TaskNotificationsTest#approvalAndFailureAlertsAreGenericAndNeverApproveOrInterrupt",
+            "TaskNotificationsTest#backgroundCompletionIsGenericHistoryFreeAndOpensItsConversation",
+            "TaskNotificationsTest#recreationKeepsOptInAndSecondRunCanBeWatched"
+          ],
+          "log": "instrumentation-granted.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#permissionDenialKeepsOptInOffAndPreventsService"
+          ],
+          "log": "instrumentation-denied.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#androidTimeoutStopsOnlyTheLocalMonitor"
+          ],
+          "log": "instrumentation-timeout.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/screenshots/17-task-completion-generic.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "notifications-attempt-4": {
+      "atUtc": "2026-11-28T18:21:35.089708+00:00",
+      "classes": [
+        "TaskNotificationsTest"
+      ],
+      "passed": true,
+      "tests": 9,
+      "passedTests": 9,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "TaskNotificationsTest#optOutNeverStartsMonitoringForRunningTask",
+            "TaskNotificationsTest#profileSwitchStopsOldMonitorWithoutCancellingTask",
+            "TaskNotificationsTest#reconnectUsesUnknownOutcomeInsteadOfInventingSuccess",
+            "TaskNotificationsTest#stopMonitoringActionLeavesServerWorkUntouched",
+            "TaskNotificationsTest#approvalAndFailureAlertsAreGenericAndNeverApproveOrInterrupt",
+            "TaskNotificationsTest#backgroundCompletionIsGenericHistoryFreeAndOpensItsConversation",
+            "TaskNotificationsTest#recreationKeepsOptInAndSecondRunCanBeWatched"
+          ],
+          "log": "instrumentation-granted.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#permissionDenialKeepsOptInOffAndPreventsService"
+          ],
+          "log": "instrumentation-denied.txt",
+          "exitCode": 0,
+          "passed": true
+        },
+        {
+          "classes": [
+            "TaskNotificationsTest#androidTimeoutStopsOnlyTheLocalMonitor"
+          ],
+          "log": "instrumentation-timeout.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/screenshots/17-task-completion-generic.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-prepare-attempt-1": {
+      "atUtc": "2026-11-28T18:17:48.417477+00:00",
+      "classes": [
+        "ProcessRecoveryTest#prepareHeldTask"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#prepareHeldTask"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-prepare-attempt-2": {
+      "atUtc": "2026-11-28T18:20:04.218168+00:00",
+      "classes": [
+        "ProcessRecoveryTest#prepareHeldTask"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#prepareHeldTask"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-verify-attempt-1": {
+      "atUtc": "2026-11-28T18:17:50.381773+00:00",
+      "classes": [
+        "ProcessRecoveryTest#verifyAfterForceStop"
+      ],
+      "passed": false,
+      "tests": 1,
+      "passedTests": 0,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#verifyAfterForceStop"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": false
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/cold-new-chat.json",
+        "screenshots/phase4-process-recovery/cold-new-chat.png",
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "process-verify-attempt-2": {
+      "atUtc": "2026-11-28T18:20:11.086120+00:00",
+      "classes": [
+        "ProcessRecoveryTest#verifyAfterForceStop"
+      ],
+      "passed": true,
+      "tests": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "ProcessRecoveryTest#verifyAfterForceStop"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/phase4-process-recovery/cold-new-chat.json",
+        "screenshots/phase4-process-recovery/cold-new-chat.png",
+        "screenshots/phase4-process-recovery/completed.json",
+        "screenshots/phase4-process-recovery/completed.png",
+        "screenshots/phase4-process-recovery/prepared.json",
+        "screenshots/phase4-process-recovery/prepared.png",
+        "screenshots/phase4-process-recovery/restored-active.json",
+        "screenshots/phase4-process-recovery/restored-active.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-1": {
+      "atUtc": "2026-11-28T17:28:14.084985+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 5,
+      "passedTests": 3,
+      "failedTests": 2,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "1051cbaebaf61f00d0de8c0b327f9d3b5ed9182a7e83d1e846a6a71330b539ad",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "1ecd0f5331b65b89ce3a7688f65856349ca07636a8e690c283b83add99b9828a"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-10": {
+      "atUtc": "2026-11-28T18:21:57.818318+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": true,
+      "tests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Release11ShellTest",
+            "MainActivityEntryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-2": {
+      "atUtc": "2026-11-28T17:43:33.432264+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 6,
+      "passedTests": 5,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "8a77b63d5f10984d2bdfda835a8694df8e15a8a494e8dd04ff5d0791a8581802"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-3": {
+      "atUtc": "2026-11-28T17:45:09.540943+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 6,
+      "passedTests": 5,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "b6452f3043d0a64a8447fcfea4115463011fc18275cfebe16150f22494c9a5b7"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.png",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-4": {
+      "atUtc": "2026-11-28T17:46:19.176417+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 6,
+      "passedTests": 5,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "b6452f3043d0a64a8447fcfea4115463011fc18275cfebe16150f22494c9a5b7"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-5": {
+      "atUtc": "2026-11-28T17:47:56.797096+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 6,
+      "passedTests": 5,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "55c6fc2057c1523009ac4d2a5568aaad7d6370aba05d6a4d043d92c2e143fb54"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.png",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-6": {
+      "atUtc": "2026-11-28T17:53:04.249408+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": true,
+      "tests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "55c6fc2057c1523009ac4d2a5568aaad7d6370aba05d6a4d043d92c2e143fb54"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-7": {
+      "atUtc": "2026-11-28T17:57:34.393799+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": true,
+      "tests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d75f66ae56743eeb42706562f5fc2460df3081da2e3e6a09f293404202e08de"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": true,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-8": {
+      "atUtc": "2026-11-28T18:09:25.167137+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": false,
+      "tests": 6,
+      "passedTests": 5,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Release11ShellTest",
+            "MainActivityEntryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": false
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.png",
+        "screenshots/release-1.1-shell/keyboard-inset-timeout.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "shell-attempt-9": {
+      "atUtc": "2026-11-28T18:12:15.176740+00:00",
+      "classes": [
+        "Release11ShellTest",
+        "MainActivityEntryTest"
+      ],
+      "passed": true,
+      "tests": 6,
+      "passedTests": 6,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Release11ShellTest",
+            "MainActivityEntryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [
+        "screenshots/release-1.1-shell/geometry.txt",
+        "screenshots/release-1.1-shell/same-chat-after-recreation-and-background.png",
+        "screenshots/release-1.1-shell/shell-dark-after-jump.png",
+        "screenshots/release-1.1-shell/shell-dark-multiline.png",
+        "screenshots/release-1.1-shell/shell-dark-short.png",
+        "screenshots/release-1.1-shell/shell-light-keyboard-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-multiline.png",
+        "screenshots/release-1.1-shell/shell-light-short.png"
+      ],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "sync-policy-attempt-1": {
+      "atUtc": "2026-11-28T18:17:17.790430+00:00",
+      "classes": [
+        "Phase5SyncTest",
+        "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+        "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+        "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+        "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+      ],
+      "passed": true,
+      "tests": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5SyncTest",
+            "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+            "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+            "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+            "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "sync-policy-attempt-2": {
+      "atUtc": "2026-11-28T18:26:40.900904+00:00",
+      "classes": [
+        "Phase5SyncTest",
+        "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+        "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+        "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+        "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+      ],
+      "passed": true,
+      "tests": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "Phase5SyncTest",
+            "LatticeUiTest#chatAndWorkPoliciesAreVerifiedAndCommandsCannotBypassChat",
+            "LatticeUiTest#chatApprovalCanBeRememberedFromAnotherScreen",
+            "LatticeUiTest#toolCatalogsStayHiddenInLiveOutputAndReloadedHistoryInBothModes",
+            "LatticeUiTest#deletionFromAnotherClientReconcilesWithoutGoingOffline"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions-attempt-1": {
+      "atUtc": "2026-11-28T17:27:11.776164+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": false,
+      "tests": 52,
+      "passedTests": 51,
+      "failedTests": 1,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "1051cbaebaf61f00d0de8c0b327f9d3b5ed9182a7e83d1e846a6a71330b539ad",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "1ecd0f5331b65b89ce3a7688f65856349ca07636a8e690c283b83add99b9828a"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions-attempt-2": {
+      "atUtc": "2026-11-28T17:36:07.072604+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": true,
+      "tests": 52,
+      "passedTests": 52,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "1051cbaebaf61f00d0de8c0b327f9d3b5ed9182a7e83d1e846a6a71330b539ad",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "ea0393c7ba3f0f86cb52ca41a02b74f53f6239b9dcb588d8d5c017c0aa53b4ba"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions-attempt-3": {
+      "atUtc": "2026-11-28T18:02:00.023953+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": true,
+      "tests": 52,
+      "passedTests": 52,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d75f66ae56743eeb42706562f5fc2460df3081da2e3e6a09f293404202e08de"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions-attempt-4": {
+      "atUtc": "2026-11-28T18:16:26.384721+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": true,
+      "tests": 52,
+      "passedTests": 52,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "MessagePolishUiTest",
+            "Phase7UiTest",
+            "Phase7FilesTest",
+            "Phase7LoadingTest",
+            "Phase7WarningsTest",
+            "Phase5GalleryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "4cad84e32e5c92bdd56a0a8eb5734bcee3933babbfa8801b745949b774616963"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    },
+    "synthetic-regressions-attempt-5": {
+      "atUtc": "2026-11-28T18:25:47.327844+00:00",
+      "classes": [
+        "MessagePolishUiTest",
+        "Phase7UiTest",
+        "Phase7FilesTest",
+        "Phase7LoadingTest",
+        "Phase7WarningsTest",
+        "Phase5GalleryTest"
+      ],
+      "passed": true,
+      "tests": 52,
+      "passedTests": 52,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "exitCode": 0,
+      "instrumentationRuns": [
+        {
+          "classes": [
+            "MessagePolishUiTest",
+            "Phase7UiTest",
+            "Phase7FilesTest",
+            "Phase7LoadingTest",
+            "Phase7WarningsTest",
+            "Phase5GalleryTest"
+          ],
+          "log": "instrumentation.txt",
+          "exitCode": 0,
+          "passed": true
+        }
+      ],
+      "apkSha256": {
+        "app/build/outputs/apk/debug/app-debug.apk": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458"
+      },
+      "evidence": [],
+      "installedDebug": false,
+      "productionPackageInstalledOrDataRead": false,
+      "uninstallOrDataClear": false,
+      "backend": "Synthetic composables, isolated in-process GET-only mock, or 10.0.2.2:4103 loopback only"
+    }
+  },
+  "buildInputsSha256": "388119e3c107a68034af6779f134ca53a8483cff003e014a9f95b7165b0ebc3d",
+  "packageVerification": {
+    "atUtc": "2026-11-28T18:41:00.981747+00:00",
+    "apks": {
+      "release": {
+        "path": "app/build/outputs/apk/release/app-release.apk",
+        "sha256": "a4b45a5039359ca62237622d1ec73c726855b41260068c4a57ec78c47da09dbd",
+        "bytes": 4506443,
+        "applicationId": "app.lattice",
+        "versionCode": 11,
+        "versionName": "1.1",
+        "debuggable": false,
+        "certificateSha256": "d31a9c12187e0ab6aa7e6554f5f2ec9e9fbb6ce36028608afd9c2822d5084e91",
+        "signatureVerified": true,
+        "alignment16KiBVerified": true,
+        "baselineAssets": {
+          "assets/dexopt/baseline.prof": 6745,
+          "assets/dexopt/baseline.profm": 818
+        }
+      },
+      "debug": {
+        "path": "app/build/outputs/apk/debug/app-debug.apk",
+        "sha256": "b22436fbc5bf15be10838ea95152c3de4a1623751d948ccc746bfd17af627fac",
+        "bytes": 69234288,
+        "applicationId": "app.lattice.debug",
+        "versionCode": 11,
+        "versionName": "1.1-debug",
+        "debuggable": true,
+        "certificateSha256": "ec77e25433468e60bdcaa4ae9488a158b2402913d6e26fe26dd81c33b667b7ef",
+        "signatureVerified": true,
+        "alignment16KiBVerified": true,
+        "baselineAssets": {}
+      },
+      "androidTest": {
+        "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+        "sha256": "408e217843c7fed7c1425aac5a846b20dc344809bfdc6d24d206278d35bcc458",
+        "bytes": 6727474,
+        "applicationId": "app.lattice.debug.test",
+        "versionCode": null,
+        "versionName": "",
+        "debuggable": true,
+        "certificateSha256": "ec77e25433468e60bdcaa4ae9488a158b2402913d6e26fe26dd81c33b667b7ef",
+        "signatureVerified": true,
+        "alignment16KiBVerified": true,
+        "baselineAssets": {}
+      }
+    },
+    "mapping": {
+      "sha256": "a3c44c23a75eaac23be61841b5ca4724efa6d516481e2af4ae0e4cc904f3b66a",
+      "mappingId": "762dd3202cf99a2ade0410ed8ab270b8367f5ead5d0f798926d2f180c648fdcc",
+      "matchingDex": [
+        "classes.dex"
+      ]
+    },
+    "buildInputsSha256": "388119e3c107a68034af6779f134ca53a8483cff003e014a9f95b7165b0ebc3d",
+    "historicalFilesUnchanged": 5516,
+    "historicalDeliveryFilesUnchanged": 116
+  },
+  "installedRelease": {
+    "atUtc": "2026-11-28T18:41:28.953441+00:00",
+    "passed": true,
+    "versionCode": "11 minSdk=28 targetSdk=36",
+    "versionName": "1.1",
+    "firstInstallTime": "2026-11-28 03:11:36",
+    "lastUpdateTime": "2026-11-29 00:11:27",
+    "uid": 10221,
+    "apkPath": "/data/app/~~GTpdFCZ9BFL92_A7uRTE3A==/app.lattice-hQ2rMRKO639v7BUUTR73Zw==/base.apk",
+    "sha256": "a4b45a5039359ca62237622d1ec73c726855b41260068c4a57ec78c47da09dbd",
+    "certificateSha256": "d31a9c12187e0ab6aa7e6554f5f2ec9e9fbb6ce36028608afd9c2822d5084e91",
+    "apkHashMatchesStagedVerifiedSignature": true,
+    "before": {
+      "versionCode": "10 minSdk=28 targetSdk=36",
+      "versionName": "1.0",
+      "firstInstallTime": "2026-11-28 03:11:36",
+      "lastUpdateTime": "2026-11-28 22:15:03",
+      "uid": 10221,
+      "apkPath": "/data/app/~~zE84BzPziVXARp-9R4JLZQ==/app.lattice-fdQz4MC5K5Z7tQm1_75q8g==/base.apk",
+      "sha256": "dc6f79a288ebf6ba8ecfdbcf77428ecfce966554cdb8a6e444d2963d6e00c58e"
+    },
+    "foreground": [
+      "topResumedActivity=ActivityRecord{245642259 u0 app.lattice/.MainActivity t5018}",
+      "ResumedActivity: ActivityRecord{245642259 u0 app.lattice/.MainActivity t5018}"
+    ],
+    "installCommand": "adb -s emulator-5554 install -r delivery/1.1/lattice-1.1-release.apk",
+    "uninstallOrDataClear": false,
+    "privateAppDataRead": false,
+    "acceptance": "Optimized-release in-place install, launcher and identity smoke only; no real-backend inference"
+  },
+  "historicalFilesUnchanged": 5516,
+  "historicalDeliveryFilesUnchanged": 116,
+  "uninstallOrDataClear": false,
+  "serverSideReadReceiptsAdded": false,
+  "acceptanceLimits": [
+    "Device acceptance uses synthetic debug composables, isolated GET-only mocks or loopback fixture only",
+    "13 opt-in live-backend JVM cases skipped per variant; no real-backend inference acceptance",
+    "38 lint warnings per variant retained; zero fatal/error findings",
+    "Optimized-release acceptance is in-place install/launch/identity smoke only",
+    "Earlier intermittent PPTX image-loading timeout retained; passing reruns establish neither root cause nor production fix",
+    "Earlier camera fixture failures and unresponsive emulator retained; restart restored connectivity without an established root cause or production networking change",
+    "No physical-camera optics, physical/OEM/TalkBack coverage, store publication or reproducible-build claim"
+  ]
+}
