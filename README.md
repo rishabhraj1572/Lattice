@@ -1,4 +1,4 @@
-<img src="docs/assets/lattice-icon.svg" width="80" height="80" alt="Lattice app icon">
+<a href="docs/assets/lattice-icon-16x9.mp4"><img src="docs/assets/lattice-icon-16x9.gif" width="800" alt="Animated Lattice app icon — OpenCode on Android"></a>
 
 # Lattice
 
