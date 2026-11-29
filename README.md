@@ -1,4 +1,6 @@
-# 🧩 Lattice
+<img src="docs/assets/lattice-icon.svg" width="80" height="80" alt="Lattice app icon">
+
+# Lattice
 
 **A native Android client for OpenCode.** Bring conversations, server-side tools, files, and long-running work into a focused Kotlin and Jetpack Compose interface—without a WebView or a separate Lattice backend.
 
@@ -8,31 +10,31 @@
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)](app/src/main/java/app/lattice/ui)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-0F766E?style=flat-square&logo=github&logoColor=white)](CONTRIBUTING.md)
 
-[⬇️ Download v1.1](https://github.com/rishabhraj1572/Lattice/releases/tag/v1.1) · [📋 Release notes](docs/RELEASE_1.1.md) · [🛠️ Build and connect](docs/BUILD_AND_CONNECT.md) · [🤝 Contribute](CONTRIBUTING.md) · [Agent guide](AGENT.md)
+[Download v1.1](https://github.com/rishabhraj1572/Lattice/releases/tag/v1.1) · [Release notes](docs/RELEASE_1.1.md) · [Build and connect](docs/BUILD_AND_CONNECT.md) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENT.md)
 
 > **Engineering release:** v1.1 is locally development-signed, not a Play Store or production-distribution release. Lattice is independently branded and is not an official OpenCode, OpenWork, OpenAI, or ChatGPT app. You connect it to a compatible engine that you control.
 
-## ✨ What's new in v1.1
+## First public release
 
-The latest published version is **v1.1** (`versionName = "1.1"`, `versionCode = 11`). This update focuses on honest activity timing, fresh launches, and composer-aware polish:
+**v1.1 is Lattice's first public release** (`versionName = "1.1"`, `versionCode = 11`). It brings native Chat and Work conversations, file and camera attachments, recovery, and light/dark themes to Android.
 
-| Change | What to expect |
+| Included in v1.1 | What to expect |
 |---|---|
-| ⏱️ Honest activity timing | Completed Chat groups show **Thought for X seconds** using complete server-reported reasoning intervals, counting overlaps once. Complete response timing is an explicitly labelled fallback; missing timing stays **duration unavailable**. |
-| 🆕 Fresh cold launches | A cold launch opens a new conversation without deleting history, scoped drafts/files, recovery records, preferences, or local unread state. Resume/recreation retain the chat; explicit task notifications still open their target. |
-| 🎨 Theme-aware bottom fade | A non-interactive fade follows the measured composer boundary while preserving keyboard resizing, reader-owned scrolling, and jump-to-latest behavior. |
+| Honest activity timing | Completed Chat groups show **Thought for X seconds** using complete server-reported reasoning intervals, counting overlaps once. Complete response timing is an explicitly labelled fallback; missing timing stays **duration unavailable**. |
+| Fresh cold launches | A cold launch opens a new conversation without deleting history, scoped drafts/files, recovery records, preferences, or local unread state. Resume/recreation retain the chat; explicit task notifications still open their target. |
+| Theme-aware bottom fade | A non-interactive fade follows the measured composer boundary while preserving keyboard resizing, reader-owned scrolling, and jump-to-latest behavior. |
 
-Work remains approval-free, affirmative Chat approvals remain remembered for matching server patterns, camera captures attach immediately, and unread acknowledgement stays **strictly device-local**. No server-side read receipts were added. See the [complete v1.1 changes and acceptance limits](docs/RELEASE_1.1.md).
+Work runs without approval prompts, Chat remembers affirmative approvals for matching server patterns, camera captures attach immediately, and unread acknowledgement is **strictly device-local**. Lattice sends no server-side read receipts. See the [v1.1 release notes and acceptance limits](docs/RELEASE_1.1.md).
 
 ## What Lattice does
 
-- 💬 **Native conversations.** Streaming responses, Markdown, code, tables, searchable history, and reader-owned scrolling with an explicit jump to the latest message.
-- 🧭 **Chat and Work modes.** V2 Chat asks for tool approval and remembers affirmative decisions for matching server request patterns. Work allows tools without approval prompts. The session policy is read back before sending; these permissions are not an operating-system sandbox.
-- ⏱️ **Clear activity, not invented reasoning.** One expandable activity group per logical Chat response. Completed rows show **Thought for X seconds**, preferring complete server-reported reasoning intervals. A response-time fallback is explicitly disclosed; missing timing stays **duration unavailable**.
-- 🆕 **A fresh start without losing context.** Cold launches open a new conversation. History and conversation-specific drafts/files remain available; background resume and configuration recreation keep the current chat.
-- 📎 **Files and camera, built in.** Photos, file selection, immediate in-app camera attachment, image galleries, PDF previews, simplified PPTX previews, and Android document-picker saving.
-- 🔄 **State that survives interruptions.** Scoped drafts and prepared files, durable delivery recovery, incremental SSE synchronization, authoritative reconnect reconciliation, and optional bounded task monitoring.
-- 🌓 **Light and dark, keyboard aware.** A compact composer and theme-aware bottom fade follow the measured composer boundary. Unread acknowledgement stays on the device; Lattice sends no server-side read receipts.
+- **Native conversations.** Streaming responses, Markdown, code, tables, searchable history, and reader-owned scrolling with an explicit jump to the latest message.
+- **Chat and Work modes.** V2 Chat asks for tool approval and remembers affirmative decisions for matching server request patterns. Work allows tools without approval prompts. The session policy is read back before sending; these permissions are not an operating-system sandbox.
+- **Clear activity, not invented reasoning.** One expandable activity group per logical Chat response. Completed rows show **Thought for X seconds**, preferring complete server-reported reasoning intervals. A response-time fallback is explicitly disclosed; missing timing stays **duration unavailable**.
+- **A fresh start without losing context.** Cold launches open a new conversation. History and conversation-specific drafts/files remain available; background resume and configuration recreation keep the current chat.
+- **Files and camera, built in.** Photos, file selection, immediate in-app camera attachment, image galleries, PDF previews, simplified PPTX previews, and Android document-picker saving.
+- **State that survives interruptions.** Scoped drafts and prepared files, durable delivery recovery, incremental SSE synchronization, authoritative reconnect reconciliation, and optional bounded task monitoring.
+- **Light and dark, keyboard aware.** A compact composer and theme-aware bottom fade follow the measured composer boundary. Unread acknowledgement stays on the device; Lattice sends no server-side read receipts.
 
 ## Screenshots
 
@@ -154,7 +156,7 @@ CONTRIBUTING.md     Contributor setup, testing, pull requests, and safety rules
 AGENT.md            Working rules for coding agents and contributors
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions to documentation, tests, accessibility, compatibility, and the native Android experience are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, coding conventions, safe test workflows, bug reports, and the pull-request checklist. Start from `main`, keep changes focused, and discuss larger behavior or dependency changes before implementation.
 
@@ -166,7 +168,7 @@ Please preserve installed data, signing identity, historical evidence, and stric
 - [Architecture and state ownership](docs/ARCHITECTURE.md)
 - [Security boundaries](docs/SECURITY.md)
 - [Compatibility](docs/COMPATIBILITY.md)
-- [v1.1 changes and acceptance limits](docs/RELEASE_1.1.md)
+- [v1.1 release notes and acceptance limits](docs/RELEASE_1.1.md)
 - [Publishing scope and sealed-archive provenance](docs/PUBLISHING_1.1.md)
 
 The Git repository is the maintainable source tree, not a dump of build outputs or device runtime data. Full retained raw evidence and historical source/evidence are preserved in the original release archives. Publishing documentation and resized README images were added after the sealed local v1.1 build; no APK was rebuilt or re-signed for that documentation update.

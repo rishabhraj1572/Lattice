@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-labelledby="title description">
+  <title id="title">Lattice app icon</title>
+  <desc id="description">Documentation copy of app/src/main/res/drawable/ic_lattice.xml, used as the application icon in AndroidManifest.xml. Original paths, colors, viewport, stroke width, and line caps are preserved.</desc>
+  <path fill="#FFFFFF" d="M0,0h108v108h-108z" />
+  <path fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" d="M31,32L54,20L77,32L77,58L54,72L31,58Z M31,45L54,58L77,45 M54,34L54,88 M31,72L54,86L77,72" />
+</svg>
