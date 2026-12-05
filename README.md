@@ -16,7 +16,7 @@
 
 ## First public release
 
-**v1.1 is Lattice's first public release** (`versionName = "1.1"`, `versionCode = 11`). It brings native Chat and Work conversations, file and camera attachments, recovery, and light/dark themes to Android.
+**v1.1 is Lattice first public release** (`versionName = "1.1"`, `versionCode = 11`). It brings native Chat and Work conversations, file and camera attachments, recovery, and light/dark themes to Android.
 
 | Included in v1.1 | What to expect |
 |---|---|
